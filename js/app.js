@@ -1,24 +1,3 @@
-const genres = [
-  { id: 1, name: "Action" },
-  { id: 2, name: "Adventure" },
-  { id: 3, name: "Animation" },
-];
-const movies = [
-  {
-    id: 101,
-    title: "The Wolf of Wall Street",
-    poster_path: "The Wolf.jpg",
-    vote_average: 8.5,
-    genre_ids: [1, 2],
-  },
-  {
-    id: 102,
-    title: "Interstellar",
-    poster_path: "Interstellar.jpg",
-    vote_average: 8.2,
-    genre_ids: [3],
-  },
-];
 //API
 const API_TOKEN =
   "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIzZWRhMGFlZDA1YTcxM2IxZGY3NTIyZDIxMjAzNDdhMiIsIm5iZiI6MTc5ODQ0Mzg1NC45MzgsInN1YiI6IjZiMzIxMzRlMjFmM2ZkY2RhNDdlZTU5OCIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.GvtgTotp_EUTxJTP-Zf9u9STajGkWyKc0HMgPVFOmDc";
