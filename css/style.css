@@ -120,6 +120,79 @@ body {
 .hero-dots .active {
     background: #ffffff;
 }
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(5,minmax(0,1fr));
+    gap: 24px;
+    margin-top: 24px;
+    padding-inline: 64px;
+}
+.movie-card {
+    overflow: hidden;
+    border-radius: 10px;
+    background: #1B1B1B;
+
+}
+.movie-card h3,
+.movie-card p {
+    margin-inline: 20px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.movie-card h3 {
+    margin-top: 16px;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 24px;
+}
+.movie-card p {
+    margin-top: 8px;
+    color: #BCBCBC;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+}
+.movie-card img {
+    width: 100%;
+    aspect-ratio: 243 / 306;
+    object-fit: cover;
+}
+
+.card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 20px 16px;
+}
+.card-footer span {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #BCBCBC;
+}
+.card-footer span::before {
+    content: "";
+    display: inline-block;
+    text-align: center;
+    width: 18px;
+    height: 18px;
+    margin-right: 2px;
+    background: url("../images/star.svg") center / contain no-repeat;
+}
+.card-footer button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #282828;
+    color: #1C97FF;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
 .pagination {
     display: flex;
     align-items: center;
