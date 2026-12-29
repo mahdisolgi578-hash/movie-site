@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie finder</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/app.js" defer ></script>
+</head>
+<body>
+    <header class="header">
+            <a href="#" class="logo"><img src="./images/IMDB logo.svg" alt="IMDB"></a>
+            <label class="search">
+                <input type="search" placeholder="Search IMDB">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_27_8669)">
+                    <path d="M15.5006 14.0006H14.7106L14.4306 13.7306C15.6306 12.3306 16.2506 10.4206 15.9106 8.39063C15.4406 5.61063 13.1206 3.39063 10.3206 3.05063C6.09063 2.53063 2.53063 6.09063 3.05063 10.3206C3.39063 13.1206 5.61063 15.4406 8.39063 15.9106C10.4206 16.2506 12.3306 15.6306 13.7306 14.4306L14.0006 14.7106V15.5006L18.2506 19.7506C18.6606 20.1606 19.3306 20.1606 19.7406 19.7506C20.1506 19.3406 20.1506 18.6706 19.7406 18.2606L15.5006 14.0006ZM9.50063 14.0006C7.01063 14.0006 5.00063 11.9906 5.00063 9.50063C5.00063 7.01063 7.01063 5.00063 9.50063 5.00063C11.9906 5.00063 14.0006 7.01063 14.0006 9.50063C14.0006 11.9906 11.9906 14.0006 9.50063 14.0006Z" fill="#797979"/>
+                    </g>
+                    <defs>
+                    <clipPath id="clip0_27_8669">
+                    <rect width="24" height="24" fill="white"/>
+                    </clipPath>
+                    </defs>
+                    </svg>
+            </label>
+            <select class="genres">
+                <option>Genre</option>
+            </select>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Dune: Part Two</h1>
+            <ul class="hero-tags">
+                <li>Action</li>
+                <li>Adventure</li>
+                <li>Drama</li>
+            </ul>
+            <p class="hero-text">
+                Paul Atreides unites with Chani and the Fremen
+                while seeking revenge against the conspirators
+                who destroyed his family.
+            </p>
+            <p class="hero-status">In theaters</p>
+        </div>
+        <div class="hero-dots" aria-hidden="true">
+            <span class="active"></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </section>
+    
+    <main>
+        <div class="movie-grid" id="movie-grid">
+            --
+        </div>
+    </main>
+    <nav class="pagination" aria-label="pagination">
+        <button class="arrow" type="button" aria-label="previous" disabled>
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_27_11753)">
+                <path d="M20.3586 13.8389L16.1922 18.0054L20.3586 22.1718C20.7774 22.5906 20.7774 23.2671 20.3586 23.6859C19.9398 24.1047 19.2633 24.1047 18.8445 23.6859L13.9157 18.757C13.4969 18.3383 13.4969 17.6617 13.9157 17.243L18.8445 12.3141C19.2633 11.8953 19.9398 11.8953 20.3586 12.3141C20.7667 12.7329 20.7774 13.4201 20.3586 13.8389Z" fill="#C3C3C3"/>
+                </g>
+                <defs>
+                <clipPath id="clip0_27_11753">
+                <rect width="35.6727" height="35.6727" fill="white" transform="translate(35.6727 1.5593e-06) rotate(90)"/>
+                </clipPath>
+                </defs>
+                </svg>              
+        </button>
+        <button type="button" aria-current="page">1</button>
+        <button type="button">2</button>
+        <span>...</span>
+        <button type="button">24</button>
+        <button type="button">25</button>
+        <button class="arrow" type="button" aria-label="next">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15.3141 21.8338L19.4805 17.6674L15.3141 13.5009C14.8953 13.0821 14.8953 12.4056 15.3141 11.9868C15.7329 11.568 16.4094 11.568 16.8282 11.9868L21.757 16.9157C22.1758 17.3345 22.1758 18.011 21.757 18.4298L16.8282 23.3586C16.4094 23.7774 15.7329 23.7774 15.3141 23.3586C14.906 22.9398 14.8953 22.2526 15.3141 21.8338Z" fill="#C3C3C3"/>
+                </svg>
+        </button>
+    </nav>
+    <footer class="footer">2025 by Karyar Studio</footer>
+</body>
+</html>
