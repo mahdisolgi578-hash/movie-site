@@ -29,7 +29,7 @@ function createMovieCard(movieData) {
   card.classList.add("movie-card");
 
   const poster = document.createElement("img");
-  const posterUrl = "https://wsrv.nl/?url=image.tmdb.org/t/p/w185" + movieData.poster + "&output=webp&q=60";
+  const posterUrl = "https://wsrv.nl/?url=image.tmdb.org/t/p/w342" + movieData.poster + "&output=webp&q=80";
   let tries = 0;
 
   poster.addEventListener("error", () => {
